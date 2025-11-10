@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 // it said to have this css file so why not
-import "./App.css";
+
 
 const app = () => {
     const [counter, setcounter] = usestate (0);
@@ -73,4 +73,3 @@ const app = () => {
     );
 }
 
-export default app;
